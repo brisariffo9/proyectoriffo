@@ -1,0 +1,134 @@
+
+/* NAVBAR PRINCIPAL */
+nav.navbar {
+  background: linear-gradient(90deg, #df9b37, #ee8804);
+  padding: 10px 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* CONTENEDOR */
+.container-fluid {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* LOGO */
+.navbar-brand {
+  color: white ;
+  font-size: 1.5rem;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.navbar-brand:hover {
+  color: #dbeafe t;
+  transform: scale(1.05);
+}
+
+/* LINKS */
+.nav-link {
+  color: white ;
+  font-size: 1rem;
+  margin: 0 8px;
+  transition: 0.3s;
+  position: relative;
+}
+
+/* LINEA ANIMADA */
+.nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background: white;
+  left: 0;
+  bottom: 0;
+  transition: 0.3s;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.nav-link:hover {
+  color: #dbeafe ;
+}
+
+/* ITEM DESACTIVADO */
+.nav-link.disabled {
+  color: #cbd5e1 ;
+  opacity: 0.7;
+}
+
+/* DROPDOWN */
+.dropdown-menu {
+  background: #1e293b;
+  border: none;
+  border-radius: 10px;
+}
+
+.dropdown-item {
+  color: white;
+  transition: 0.3s;
+}
+
+.dropdown-item:hover {
+  background: #ebbd25;
+  color: white;
+}
+
+/* BUSCADOR */
+.form-control {
+  border-radius: 8px;
+  border: none;
+}
+
+.form-control:focus {
+  box-shadow: 0 0 5px rgba(255,255,255,0.5);
+}
+
+/* BOTON */
+.btn-outline-success {
+  color: white;
+  border-color: white;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.btn-outline-success:hover {
+  background: white;
+  color: #eb7e25;
+  border-color: white;
+}
+
+/* BOTON MOBILE */
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+/* RESPONSIVE */
+@media (max-width: 991px) {
+  .navbar-nav {
+    text-align: center;
+    margin-top: 15px;
+  }
+
+  .nav-link {
+    margin: 10px 0;
+  }
+
+  form.d-flex {
+    margin-top: 15px;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .btn-outline-success {
+    width: 100%;
+  }
+}
